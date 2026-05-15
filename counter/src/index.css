@@ -1,0 +1,146 @@
+@import url("https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #bebc88;
+  font-family: "Luckiest Guy", cursive;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.title {
+  color: #003b2f;
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.counter-display {
+  width: 420px;
+  height: 130px;
+  background: #e8e8e8;
+  border: 7px solid #003b2f;
+  border-radius: 28px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.counter-display span {
+  font-size: 90px;
+  color: #003b2f;
+}
+
+.button-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.circle-btn {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 5px solid #003b2f;
+  background: #bebc88;
+
+  font-size: 60px;
+  color: #003b2f;
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: 0.2s;
+}
+
+.circle-btn:hover {
+  transform: scale(1.05);
+}
+
+.reset-btn {
+  padding: 10px 28px;
+  border-radius: 20px;
+  border: 5px solid #003b2f;
+  background: #bebc88;
+
+  color: #003b2f;
+  font-size: 32px;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.reset-btn:hover {
+  transform: scale(1.05);
+}
+
+.goal-text {
+  margin-top: 15px;
+  color: #003b2f;
+  font-size: 28px;
+}
+
+.message-container {
+  width: 570px;
+  background: #b3c77b;
+  border: 5px solid #f2f2f2;
+  border-radius: 28px;
+
+  margin-top: 35px;
+  padding: 28px;
+}
+
+
+.message-input {
+  width: 100%;
+  height: 48px;
+
+  background: #ececec;
+  border: 5px solid #003b2f;
+  border-radius: 12px;
+
+  padding-left: 15px;
+
+  font-size: 20px;
+  font-family: "Luckiest Guy", cursive;
+  color: #003b2f;
+
+  outline: none;
+}
+
+.message-input::placeholder {
+  color: #003b2f;
+  opacity: 0.7;
+}
+
+
+.message-display {
+  margin-top: 22px;
+
+  width: 100%;
+  height: 150px;
+
+  background: #ececec;
+  border: 5px solid #003b2f;
+  border-radius: 12px;
+
+  padding: 15px;
+
+  font-size: 22px;
+  font-family: "Luckiest Guy", cursive;
+  color: #003b2f;
+}
